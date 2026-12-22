@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["FG7KD2G6QX.com.novaventuresco.CareerAtlas"],
+        "components": [
+          { "/": "/careeratlas/jobs/*", "comment": "A CareerAtlas job's link (I6 spec 04, D96)." }
+        ]
+      }
+    ]
+  }
+}
