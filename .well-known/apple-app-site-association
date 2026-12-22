@@ -4,6 +4,11 @@
       {
         "appIDs": ["FG7KD2G6QX.com.novaventuresco.CareerAtlas"],
         "components": [
+          {
+            "/": "/careeratlas/jobs/*/index.html",
+            "exclude": true,
+            "comment": "The same page by its file name opens in Safari, which offers the app: links.rule reads only the pattern (/qa 04 L-02)."
+          },
           { "/": "/careeratlas/jobs/*", "comment": "A CareerAtlas job's link (I6 spec 04, D96)." }
         ]
       }
